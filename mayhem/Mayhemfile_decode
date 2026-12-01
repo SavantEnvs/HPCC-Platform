@@ -1,0 +1,9 @@
+project: savantenvs/HPCC-Platform
+target: decode
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/decode/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_decode
+    libfuzzer: true
+    timeout: 10

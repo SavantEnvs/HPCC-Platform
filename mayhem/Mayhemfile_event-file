@@ -1,0 +1,9 @@
+project: savantenvs/HPCC-Platform
+target: event-file
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/event-file/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_event_file
+    libfuzzer: true
+    timeout: 10

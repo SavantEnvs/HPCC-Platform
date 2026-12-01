@@ -1,0 +1,10 @@
+root:
+  name: abc
+  list:
+  - x: 1
+  - x: 2
+  ref: &a {k: v}
+  alias: *a
+  text: |
+    multi
+    line

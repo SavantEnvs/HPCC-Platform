@@ -1,0 +1,9 @@
+project: savantenvs/HPCC-Platform
+target: compressed-file
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/compressed-file/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_compressed_file
+    libfuzzer: true
+    timeout: 10

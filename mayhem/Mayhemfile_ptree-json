@@ -1,0 +1,9 @@
+project: savantenvs/HPCC-Platform
+target: ptree-json
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ptree-json/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_ptree_json
+    libfuzzer: true
+    timeout: 10
